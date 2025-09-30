@@ -92,7 +92,7 @@ def create_line_chart(rows):
     return encoded
 
 # -------------------------
-# Routes
+# Routes through the chrome
 # -------------------------
 @app.route("/", methods=["GET", "POST"])
 def index():
